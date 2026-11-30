@@ -136,7 +136,7 @@ header nav a:hover {
 }
 
 .button-link:hover {
-    color: var(--color-accent-hover);
+    color: var(--color-on-accent);
     background-color: var(--color-accent-hover);
 }
 
